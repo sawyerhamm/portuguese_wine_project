@@ -1,6 +1,6 @@
 # Portuguese Wines As A Mispriced Asset: Are Portuguese Wines Systemically Undervalued in the US Consumer Market?
 
-An empirical investigation, utilizing econometric and machine learning analysis techniques, into whether Portuguese wines, and particularly protected appellation wines (*Denominação de Origem Controlada*, or DOC, in Portugal), are systematically underpriced relative to international peers after controlling for critic quality ratings, wine style, chemical attributes, and terroir in the US consumer market. 
+An investigation, using econometric and machine learning techniques, into whether Portuguese wines, and particularly protected appellation wines (*Denominação de Origem Controlada*, or DOC, in Portugal), are systematically underpriced relative to international peers after controlling for critic quality ratings, wine style, chemical attributes, and terroir in the US consumer market. 
 
 ---
 
