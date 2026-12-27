@@ -1,3 +1,24 @@
+# Data files (keep raw/large CSVs out of Git; reference Kaggle/UN Comtrade in README)
+data/
+*.csv
+*.xlsx
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# -----
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
